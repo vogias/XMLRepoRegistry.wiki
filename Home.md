@@ -20,3 +20,7 @@ The program for the **list** and delete functionalities offers two options:
 For the **listing** functionality one can get either all repository entries info or a the oai-pmh target URL and the respective metadata prefix.
 
 For the **delete** functionality one can delete all repository entries or a specific one.
+
+If no input is provided then the program uses the command prompt functionality:
+``Choose one of the following actions:
+1. Add repository | 2. List repositories | 3. Delete repository
