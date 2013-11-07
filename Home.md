@@ -9,7 +9,7 @@ The latest jdk should be installed from [here](http://www.oracle.com/technetwork
 
 ***
 ##Features
-Using XMLRepoRegistry one can **add,list** and **delete **repositories entries.
+Using XMLRepoRegistry one can **add,list** and **delete** repositories entries.
 A new repository entry is saved as an XML file to a specific folder.
 It is possible to **add **a new repository either manually or automatically.In the second case one has to input just the oai-pmh target URL and the respective metadata prefix.
 
