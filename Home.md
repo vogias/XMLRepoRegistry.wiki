@@ -30,8 +30,13 @@ If no input is provided then the program uses the command prompt functionality:
 The command line args can be used for the list and delete functionality like the following:
 
 Delete a specific repository:
-> java -jar XMLRegistry.jar -d organic_edunet
+> java -jar XMLRegistry.jar -d repository_name
 
 Delete all repository entries:
 > java -jar XMLRegistry.jar -d -a
 
+List all repository entries:
+> java -jar XMLRegistry.jar -l -a
+
+List specific information for a specific repository entry:
+> java -jar XMLRegistry.jar -l repository_name
