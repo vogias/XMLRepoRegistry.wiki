@@ -6,4 +6,4 @@ XMLRepoRegistry is a repository catalog. It organizes oai-pmh based metadata rep
 ***
 ## Requirements
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-***
+##Features
