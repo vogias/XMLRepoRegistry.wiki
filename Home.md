@@ -6,4 +6,17 @@ XMLRepoRegistry is a repository catalog. It organizes oai-pmh based metadata rep
 ***
 ## Requirements
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+***
 ##Features
+Using XMLRepoRegistry one can add,list and delete repositories entries.
+A new repository entry is saved as an XML file to a specific folder.
+It is possible to add a new repository either manually or automatically.In the second case one has to input just the oai-pmh target URL and the respective metadata prefix.
+
+The program for the list and delete functionalities offers two options:
+1. Using command line args.
+2. Using the command line prompt.
+
+For the listing functionality one can get either all repository entries info or a the oai-pmh target URL and the respective metadata prefix.
+
+For the delete functionality one can delete all repository entries or a specific one.
