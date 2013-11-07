@@ -40,3 +40,6 @@ List all repository entries:
 
 List specific information for a specific repository entry:
 > java -jar XMLRegistry.jar -l repository_name
+
+## Configuration
+In the configure.properties file one should fill the `registry.folder.path` this will be the path where the XML representation of each repository will be stored.
