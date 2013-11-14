@@ -54,18 +54,4 @@ DATE REPOSITORY_NAME STATUS(NEW|DELETED) OAI-PMH_URL OAI-PMH_PREFIX OAI-PMH-VERS
 
 ## Internal XML Schema
 
-repository
-
-    delPolicy
-
-    granularity
-
-    name
-
-    oaiVersion
-
-    prefix
-
-    responsible
-
-    url
+![tezrt](https://pithos.okeanos.grnet.gr/public/DofxyazNEd3xAVy9ShfYS5)
