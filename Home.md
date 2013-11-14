@@ -54,12 +54,11 @@ DATE REPOSITORY_NAME STATUS(NEW|DELETED) OAI-PMH_URL OAI-PMH_PREFIX OAI-PMH-VERS
 
 ## Internal XML Schema
 
-<repository>
-    <delPolicy></delPolicy>
-    <granularity></granularity>
-    <name></name>
-    <oaiVersion></oaiVersion>
-    <prefix></prefix>
-    <responsible></responsible>
-    <url></url>
-</repository>
+repository
+    delPolicy
+    granularity
+    name
+    oaiVersion
+    prefix
+    responsible
+    url
