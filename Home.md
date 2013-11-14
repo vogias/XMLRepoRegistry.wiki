@@ -51,3 +51,15 @@ In the configure.properties file one should fill the `registry.folder.path` this
 The structure of the log file created is the following:
 
 DATE REPOSITORY_NAME STATUS(NEW|DELETED) OAI-PMH_URL OAI-PMH_PREFIX OAI-PMH-VERSION DELETED_RECORDS_POLICY GRANULARITY RESPONSIBLE-PERSONMAIL
+
+## Internal XML Schema
+
+<repository>
+    <delPolicy></delPolicy>
+    <granularity></granularity>
+    <name></name>
+    <oaiVersion></oaiVersion>
+    <prefix></prefix>
+    <responsible></responsible>
+    <url></url>
+</repository>
