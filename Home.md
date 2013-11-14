@@ -46,3 +46,8 @@ List specific information for a specific repository entry:
 
 ## Configuration
 In the configure.properties file one should fill the `registry.folder.path` this will be the path where the XML representation of each repository will be stored.
+
+## Log file structure
+The structure of the log file created is the following:
+
+> DATE REPOSITORY_NAME STATUS(NEW|DELETED) OAI-PMH_URL OAI-PMH_PREFIX OAI-PMH-VERSION DELETED_RECORDS_POLICY GRANULARITY RESPONSIBLE-PERSONMAIL
